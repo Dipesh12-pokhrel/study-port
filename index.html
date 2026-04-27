@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>StudyPort | Your Perfect Study Space in Kathmandu</title>
+  <title>Study Pods | Your Perfect Study Space in Kathmandu</title>
   <meta
     name="description"
-    content="StudyPort in Putalisadak, Dillibazar, Kathmandu offers quiet, modern study ports for individuals and groups. Book your study space today."
+    content="Study Pods in Putalisadak, Dillibazar, Kathmandu offers quiet, modern study pods for individuals and groups. Book your study space today."
   />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -26,9 +26,9 @@
 <body>
   <header class="site-header" id="top">
     <div class="container nav-wrap">
-      <a href="#home" class="brand" aria-label="StudyPort Home">
+      <a href="#home" class="brand" aria-label="Study Pods Home">
         <i class="fa-solid fa-book-open-reader"></i>
-        <span>StudyPort</span>
+        <span>Study Pods</span>
       </a>
 
       <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">
@@ -61,8 +61,8 @@
           <p class="eyebrow">Putalisadak, Dillibazar, Kathmandu</p>
           <h1>Your Perfect Study Space in Kathmandu</h1>
           <p class="hero-text">
-            Book focused study ports for solo deep work or collaborative group sessions.
-            StudyPort provides a calm, connected, and professional environment for students and professionals.
+            Book focused study pods for solo deep work or collaborative group sessions.
+            Study Pods provides a calm, connected, and professional environment for students and professionals.
           </p>
           <div class="hero-actions">
             <a href="#booking" class="btn btn-primary">Book Now</a>
@@ -97,14 +97,14 @@
           <article class="card">
             <h3>Who We Are</h3>
             <p>
-              StudyPort is a modern study-space business in the heart of Kathmandu,
+              Study Pods is a modern study-space business in the heart of Kathmandu,
               created to support concentration, collaboration, and productivity in a distraction-free setting.
             </p>
           </article>
           <article class="card">
             <h3>Our Mission</h3>
             <p>
-              To offer reliable, accessible, and inspiring study ports where learners,
+              To offer reliable, accessible, and inspiring study pods where learners,
               freelancers, and teams can achieve their goals with comfort and consistency.
             </p>
           </article>
@@ -118,7 +118,7 @@
           <article class="card">
             <h3>Location</h3>
             <p>
-              StudyPort, Putalisadak, Dillibazar, Kathmandu, Nepal.
+              Study Pods, Putalisadak, Dillibazar, Kathmandu, Nepal.
               Close to major academic hubs and easy public transport access.
             </p>
           </article>
@@ -140,7 +140,7 @@
           </article>
           <article class="service-card">
             <i class="fa-solid fa-volume-xmark"></i>
-            <h3>Quiet Study Environment</h3>
+            <h3>Study Pods Environment</h3>
             <p>Noise-managed zones for deep concentration and long productive sessions.</p>
           </article>
           <article class="service-card">
@@ -166,12 +166,12 @@
       <div class="container reveal">
         <div class="section-head">
           <p class="eyebrow">Gallery</p>
-          <h2>StudyPort Spaces</h2>
+            <h2>Study Pods Spaces</h2>
         </div>
         <div class="gallery-grid">
           <figure>
             <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=900&q=80" alt="Quiet study desks" />
-            <figcaption>Quiet Desk Zone</figcaption>
+            <figcaption>Study Pods Zone</figcaption>
           </figure>
           <figure>
             <img src="https://images.unsplash.com/photo-1497215842964-222b430dc094?auto=format&fit=crop&w=900&q=80" alt="Modern group room" />
@@ -192,7 +192,7 @@
     <section class="section alt" id="booking">
       <div class="container reveal">
         <div class="section-head">
-          <p class="eyebrow">Book a Port</p>
+          <p class="eyebrow">Book a Pod</p>
           <h2>Reserve Your Study Space</h2>
         </div>
 
@@ -200,10 +200,12 @@
           <form id="bookingForm" class="card form" novalidate>
             <div class="field-group two">
               <label>
-                Booking Type
+                Hourly Slot
                 <select id="bookingType" name="bookingType" required>
-                  <option value="single">Single Booking</option>
-                  <option value="group">Group Booking</option>
+                  <option value="1">1 Hour</option>
+                  <option value="2">2 Hours</option>
+                  <option value="3">3 Hours</option>
+                  <option value="4">4 Hours</option>
                 </select>
               </label>
               <label>
@@ -236,18 +238,26 @@
 
             <div class="field-group">
               <label>
-                Time Slot
+                Slot Time
                 <select id="timeSlot" name="timeSlot" required>
                   <option value="">Select a time slot</option>
-                  <option>7:00 AM - 10:00 AM</option>
-                  <option>10:00 AM - 1:00 PM</option>
-                  <option>2:00 PM - 5:00 PM</option>
-                  <option>6:00 PM - 9:00 PM</option>
+                  <option>7:00 AM - 8:00 AM</option>
+                  <option>8:00 AM - 9:00 AM</option>
+                  <option>9:00 AM - 10:00 AM</option>
+                  <option>10:00 AM - 11:00 AM</option>
+                  <option>11:00 AM - 12:00 PM</option>
+                  <option>12:00 PM - 1:00 PM</option>
+                  <option>2:00 PM - 3:00 PM</option>
+                  <option>3:00 PM - 4:00 PM</option>
+                  <option>4:00 PM - 5:00 PM</option>
+                  <option>5:00 PM - 6:00 PM</option>
+                  <option>6:00 PM - 7:00 PM</option>
+                  <option>7:00 PM - 8:00 PM</option>
                 </select>
               </label>
             </div>
 
-            <p class="price-note" id="priceText">Estimated Price: NPR 500</p>
+            <p class="price-note" id="priceText">Estimated Price: NPR 150 per hour</p>
 
             <button type="button" class="btn btn-outline" id="previewBtn">Preview Booking</button>
             <button type="submit" class="btn btn-primary">Confirm Booking</button>
@@ -321,13 +331,13 @@
           </form>
 
           <div class="card contact-info">
-            <h3>StudyPort Kathmandu</h3>
+            <h3>Study Pods Kathmandu</h3>
             <p><i class="fa-solid fa-location-dot"></i> Putalisadak, Dillibazar, Kathmandu, Nepal</p>
             <p><i class="fa-solid fa-phone"></i> +977 9800000000</p>
-            <p><i class="fa-solid fa-envelope"></i> hello@studyport.com</p>
+            <p><i class="fa-solid fa-envelope"></i> hello@studypods.com</p>
             <div class="map-wrap">
               <iframe
-                title="StudyPort Location"
+                title="Study Pods Location"
                 src="https://www.google.com/maps?q=Putalisadak%2C%20Kathmandu&output=embed"
                 loading="lazy"
                 referrerpolicy="no-referrer-when-downgrade"
@@ -367,7 +377,7 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div>
-        <h3>StudyPort</h3>
+        <h3>Study Pods</h3>
         <p>Your trusted study space in Kathmandu.</p>
       </div>
       <div>
@@ -380,10 +390,10 @@
         <h4>Contact</h4>
         <p>Putalisadak, Dillibazar, Kathmandu</p>
         <p>+977 9800000000</p>
-        <p>hello@studyport.com</p>
+        <p>hello@studypods.com</p>
       </div>
     </div>
-    <p class="copyright">© 2026 StudyPort. All rights reserved.</p>
+    <p class="copyright">© 2026 Study Pods. All rights reserved.</p>
   </footer>
 
   <div class="modal" id="authModal" aria-hidden="true">

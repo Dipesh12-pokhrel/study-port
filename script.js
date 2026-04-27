@@ -21,32 +21,17 @@ const closeAuth = document.getElementById("closeAuth");
 const tabButtons = document.querySelectorAll(".tab");
 const tabPanes = document.querySelectorAll(".tab-pane");
 
-const PRICING = {
-  single: 500,
-  group: 1600,
-};
+const HOURLY_RATE = 150;
 
 function formatNPR(amount) {
   return `NPR ${amount.toLocaleString("en-NP")}`;
 }
 
 function calculatePrice() {
-  const type = bookingType.value;
-  const people = Number(peopleInput.value) || 1;
+  const hours = Number(bookingType.value) || 1;
+  const total = HOURLY_RATE * hours;
 
-  let total = PRICING.single;
-
-  if (type === "single") {
-    total = PRICING.single * people;
-  } else {
-    // Group booking has a base package price and a per-person increment above 4.
-    total = PRICING.group;
-    if (people > 4) {
-      total += (people - 4) * 250;
-    }
-  }
-
-  priceText.textContent = `Estimated Price: ${formatNPR(total)}`;
+  priceText.textContent = `Estimated Price: ${formatNPR(total)} per ${hours} hour${hours > 1 ? "s" : ""}`;
   return total;
 }
 
@@ -106,7 +91,7 @@ function buildBookingSummary() {
     Name: document.getElementById("name").value.trim(),
     Email: document.getElementById("email").value.trim(),
     Phone: document.getElementById("phone").value.trim(),
-    Type: bookingType.value === "single" ? "Single Booking" : "Group Booking",
+    Type: `${bookingType.value} Hour Slot`,
     Date: document.getElementById("date").value,
     Slot: document.getElementById("timeSlot").value,
     People: peopleInput.value,
@@ -231,7 +216,7 @@ contactForm?.addEventListener("submit", (event) => {
     return;
   }
 
-  contactFormMessage.textContent = "Thanks for contacting StudyPort. We will get back to you soon.";
+  contactFormMessage.textContent = "Thanks for contacting Study Pods. We will get back to you soon.";
   contactFormMessage.style.color = "#1f9d55";
   contactForm.reset();
 });
